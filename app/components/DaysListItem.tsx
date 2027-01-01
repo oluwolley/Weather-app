@@ -15,7 +15,7 @@ export function DaysListItem({
   Icon,
 }: DaysListItemProps) {
   return (
-    <li className="flex items-end justify-between gap-4 py-4 border-t border-border [--animation-duration:0]">
+    <li className="flex items-end justify-between gap-4 py-4 border-t border-muted-foreground [--animation-duration:0]">
       <div className="flex flex-col gap-1">
         <h3 className="text-base font-medium text-shadow-sm">{day}</h3>
         <div className="flex gap-4 text-base font-normal">
